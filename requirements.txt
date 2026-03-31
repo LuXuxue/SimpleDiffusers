@@ -1,0 +1,6 @@
+accelerate
+diffusers
+peft
+tomesd
+flask
+flask-cors
